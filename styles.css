@@ -16,6 +16,7 @@ body {
 
 main {
 	width: 100%;
+	padding: 0 2rem;
 }
 
 .yo {
@@ -34,9 +35,9 @@ main {
 }
 
 .yo img {
-	width: 240px;
-	height: 240px;
-	border-radius: 100%;
+	width: 200px;
+	height: 200px;
+	border-radius: 0;
 	justify-content: center;
 	align-items: center;
 }
@@ -52,6 +53,10 @@ main {
 	height: auto;
 }
 
+h2#misc-heading {
+	text-align: center;
+}
+
 .page {
 	display: none;
 }
@@ -64,7 +69,6 @@ main {
 	text-decoration: underline;
 	text-underline-offset: 6px;
 }
-
 
 ul {
 	list-style-type: none;
@@ -88,14 +92,35 @@ a {
 }
 
 .navbar {
+	display: flex;
 	justify-content: center;
+	align-items: center;
+	gap: 2rem;
+	padding: 1rem 0;
 	text-align: center;
-
 }
+
+.nav-link {
+	color: #fff;
+	text-decoration: none;
+	font-size: 1rem;
+	transition: color 0.2s;
+}
+
+.nav-link:hover {
+	color: #555555;
+}
+
+.nav-link.active {
+	color: #555555;
+	text-decoration: underline;
+	text-underline-offset: 6px;
+}
+
 @media (max-width: 640px) {
 	main {
 		max-width: 100%;
-		padding: 0;
+		padding: 0 1rem;
 	}
 
 	.yo {
@@ -122,6 +147,211 @@ a {
 		width: 100%;
 		height: auto;
 	}
+}
 
+/* stolen from aureal.dev */
+.home-main {
+	text-align: center;
+	margin-top: 1rem;
+}
 
+.home-main h1 {
+	font-family: 'IBMPlex Mono', monospace;
+	font-size: 2.5rem;
+	font-weight: 700;
+	color: #fff;
+	margin-bottom: 0.5rem;
+	letter-spacing: -0.03em;
+}
+
+.home-main .home-sub {
+	font-family: monospace;
+	font-size: 0.85rem;
+	color: #666;
+	margin-bottom: 2rem;
+}
+
+/* stolen from an online forum */
+.ascii-portrait {
+	font-family: monospace;
+	font-size: 0.6rem;
+	line-height: 1;
+	color: #444;
+	text-align: center;
+	margin: 2rem 0 1rem;
+	white-space: pre;
+}
+
+/* Discord presence thing TODO: make it like aureal */
+#presenceStatus {
+	font-size: 0.9rem;
+	color: #888;
+	text-align: center;
+	margin-bottom: 6px;
+	font-family: monospace;
+}
+
+#presenceActivity {
+	font-size: 0.9rem;
+	color: #888;
+	text-align: center;
+	font-family: monospace;
+}
+
+#presenceActivity.show { color: #fff; }
+
+.hidden { display: none !important; }
+
+.misc-accounts {
+	margin-top: 24px;
+	text-align: center;
+}
+
+.misc-accounts .account {
+	margin: 0.5rem 0;
+	font-family: monospace;
+	font-size: 0.95rem;
+	color: #888;
+}
+
+.misc-accounts .account strong {
+	color: #fff;
+}
+
+.misc-spotify {
+	margin-top: 24px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+}
+
+.misc-spotify h3 {
+	font-size: 1rem;
+	color: #888;
+	margin: 0 0 10px 0;
+}
+
+.misc-spotify .spotify-block {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+}
+
+.misc-spotify .spotify-art {
+	width: 200px;
+	height: 200px;
+	border-radius: 0;
+	background: #000;
+	border: 1px solid #333;
+	object-fit: cover;
+}
+
+.misc-spotify .spotify-info {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	margin-top: 6px;
+}
+
+.misc-spotify #miscSpotifySong {
+	font-weight: bold;
+	font-size: 0.9rem;
+	color: #fff;
+	margin: 0;
+}
+
+.misc-spotify #miscSpotifyArtist {
+	font-size: 0.8rem;
+	color: #888;
+	margin: 2px 0 0 0;
+}
+
+.misc-spotify #miscSpotifyAlbum {
+	font-size: 0.7rem;
+	color: #666;
+	margin: 2px 0 0 0;
+}
+
+.skills-header {
+	text-align: center;
+	margin: 2rem 0 1.5rem;
+}
+
+.skills-header h2 {
+	font-size: 1.5rem;
+	margin-bottom: 0.25rem;
+	color: #fff;
+}
+
+.skills-header p {
+	font-size: 0.9rem;
+	color: #888;
+}
+
+.repos-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+	gap: 1rem;
+	margin-bottom: 2.5rem;
+}
+
+.repo-card {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 1rem 1.25rem;
+	background: #141414;
+	border: 1px solid #2a2a2a;
+	text-decoration: none;
+	color: #fff;
+	transition: border-color 0.2s, background 0.2s;
+}
+
+.repo-card:hover {
+	background: #1e1e1e;
+	border-color: #444;
+}
+
+.repo-info .repo-name {
+	display: block;
+	font-weight: 700;
+	font-size: 1rem;
+	letter-spacing: -0.01em;
+	margin-bottom: 0.15rem;
+}
+
+.repo-info .repo-desc {
+	font-size: 0.8rem;
+	color: #888;
+}
+
+.repo-link {
+	font-size: 0.75rem;
+	color: #555;
+	font-family: monospace;
+}
+
+.repo-card:hover .repo-link {
+	color: #888;
+}
+
+.tech-stack {
+	text-align: center;
+	margin-bottom: 2rem;
+}
+
+.tech-stack h3 {
+	font-size: 1rem;
+	margin-bottom: 1rem;
+	color: #888;
+}
+
+.tech-stack img {
+	max-width: 100%;
+	height: auto;
 }
